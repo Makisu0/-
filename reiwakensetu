@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>令和建設｜外構リフォーム専門</title>
+  <meta name="description" content="岡山市の外構リフォームなら令和建設へ。高齢者に優しい外構・駐車場・スロープ・フェンス・カーポート施工までお任せください。">
+  <style>
+    body { font-family: 'Helvetica', sans-serif; margin: 0; line-height: 1.6; }
+    header, nav, section, footer { padding: 20px; max-width: 1000px; margin: auto; }
+    nav a { margin: 0 10px; text-decoration: none; color: #333; }
+    img { max-width: 100%; height: auto; display: block; margin: 10px 0; }
+    h2 { border-bottom: 2px solid #ccc; padding-bottom: 5px; }
+    .gallery { display: flex; flex-wrap: wrap; gap: 10px; }
+    .gallery div { flex: 1 1 30%; }
+    footer { text-align: center; background: #f5f5f5; padding: 30px 20px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="https://drive.google.com/thumbnail?id=1OjrA-NUxVkNGhj2nTBhrpG13anQhg3r_&sz=w1000" alt="ロゴ" style="width: 150px;">
+  <h1>令和建設</h1>
+  <p>暮らしをもっと快適に――やさしい外構リフォーム</p>
+  <img src="https://drive.google.com/thumbnail?id=1sdpAq5zlqMtG8k5Kc4_aWD-O1-8J_8nt&sz=w1000" alt="トップバナー">
+</header>
+
+<nav>
+  <a href="#service">サービス</a>
+  <a href="#works">施工実績</a>
+  <a href="#voice">お客様の声</a>
+  <a href="#blog">ブログ</a>
+  <a href="#company">会社案内</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">お問い合わせ</a>
+</nav>
+
+<section id="service">
+  <h2>サービス紹介</h2>
+  <p>安心・快適な毎日を支える、住まいの外構リフォーム。</p>
+  <img src="https://drive.google.com/thumbnail?id=1hf3_l5TLyIT0hX9PmcQiSkotF9iHywZ1&sz=w1000" alt="サービス紹介バナー">
+
+  <h3>カーポート設置</h3>
+  <img src="https://drive.google.com/thumbnail?id=1fuHjEmzSLv4Suc10VYzZzdK5RE7X9R6o&sz=w1000" alt="カーポート施工">
+
+  <h3>カラーコンクリート施工</h3>
+  <img src="https://drive.google.com/thumbnail?id=1GTO4IJ-XaUHlD-4rFVT09AlqeuottwCM&sz=w1000" alt="カラーコンクリート">
+
+  <h3>目隠しフェンス</h3>
+  <img src="https://drive.google.com/thumbnail?id=1Ab2TJPlJjhjz_TwVYgXppVkhHlj3RSxB&sz=w1000" alt="フェンス">
+</section>
+
+<section id="works">
+  <h2>施工実績</h2>
+  <div class="gallery">
+    <div>
+      <img src="https://drive.google.com/thumbnail?id=1Ab2TJPlJjhjz_TwVYgXppVkhHlj3RSxB&sz=w1000" alt="フェンス施工">
+      <p>目隠しフェンス施工</p>
+    </div>
+    <div>
+      <img src="https://drive.google.com/thumbnail?id=1kLUp8IZVGcBxBqA0EtcUW4CoGXtcRZB1&sz=w1000" alt="カーポート＋土間">
+      <p>カーポート＋土間施工</p>
+    </div>
+    <div>
+      <img src="https://drive.google.com/thumbnail?id=1sDl4MF-L4Tdib0HXGiv7dn1HijEsU1gd&sz=w1000" alt="駐車場施工">
+      <p>駐車場拡張リフォーム</p>
+    </div>
+  </div>
+</section>
+
+<section id="voice">
+  <h2>お客様の声</h2>
+  <p><strong>岡山市・60代女性：</strong> 玄関の段差がなくなって楽になりました。</p>
+  <p><strong>倉敷市・70代男性：</strong> スロープと手すりで安心して外に出られます。</p>
+  <p><strong>岡山市・50代男性：</strong> 見た目もキレイで家族にも好評です。</p>
+</section>
+
+<section id="blog">
+  <h2>ブログ・お知らせ</h2>
+  <ul>
+    <li><strong>2025/11/01：</strong> 年末のリフォームご相談受付中！</li>
+    <li><strong>2025/10/15：</strong> バリアフリー設計のポイント公開中。</li>
+    <li><strong>2025/09/30：</strong> 施工実績を更新しました。</li>
+  </ul>
+</section>
+
+<section id="company">
+  <h2>会社案内</h2>
+  <p><strong>会社名：</strong>令和建設</p>
+  <p><strong>所在地：</strong>岡山県岡山市北区田益617</p>
+  <p><strong>電話番号：</strong>086-250-4681</p>
+  <p><strong>メール：</strong>reiwa_kensetu0@yahoo.co.jp</p>
+  <p><strong>営業時間：</strong>平日9:00〜19:00（日曜定休）</p>
+  <p><strong>代表挨拶：</strong><br> 高齢者にもやさしい外構リフォームを地域密着で行っています。</p>
+</section>
+
+<section id="faq">
+  <h2>よくある質問</h2>
+  <p><strong>Q. 見積もりは無料？</strong><br>はい、無料です。</p>
+  <p><strong>Q. 工期はどれくらい？</strong><br>小規模で3日〜、内容により異なります。</p>
+  <p><strong>Q. 高齢者向けも対応？</strong><br>はい、スロープ・手すり・滑り止め舗装など対応します。</p>
+</section>
+
+<section id="contact">
+  <h2>お問い合わせ</h2>
+  <img src="https://drive.google.com/thumbnail?id=1c-rTOoFbzMu1ip0HK30tWjEnDpU88U69&sz=w1000" alt="問い合わせバナー">
+  <p>下記フォームからお気軽にご連絡ください。</p>
+  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfukC36L2ll5rLk0lERUDelit8ge3a_gWvGqWvjycVO5XQkWA/viewform?embedded=true" width="100%" height="1000" frameborder="0" marginheight="0" marginwidth="0">読み込んでいます…</iframe>
+</section>
+
+<footer>
+  <p>&copy; 2025 令和建設</p>
+  <p>
+    <a href="https://www.instagram.com/reiwa.kensetu/" target="_blank">Instagram</a> |
+    <a href="https://youtube.com/channel/UCJgmIxXFjrakB_gK-aImiMA" target="_blank">YouTube</a> |
+    <a href="https://www.tiktok.com/@reiwa.kensetu" target="_blank">TikTok</a>
+  </p>
+</footer>
+
+</body>
+</html>
